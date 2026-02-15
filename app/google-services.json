@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "146708055724",
+    "project_id": "flyapp-f7475",
+    "storage_bucket": "flyapp-f7475.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146708055724:android:031cc7dcb346d8468e0109",
+        "android_client_info": {
+          "package_name": "com.example.fly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAAB47cpcFfY2Tl-5WZXqI-ZU0Je7nkFE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

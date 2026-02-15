@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thread Item Layout - Individual thread card -->
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/surface"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Author Avatar Placeholder -->
+        <View
+            android:id="@+id/view_avatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/profile_placeholder"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- Author Name -->
+        <TextView
+            android:id="@+id/tv_author_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Author Name"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintTop_toTopOf="@id/view_avatar"
+            app:layout_constraintStart_toEndOf="@id/view_avatar"
+            app:layout_constraintEnd_toStartOf="@id/tv_time_ago"
+            android:layout_marginStart="12dp"/>
+
+        <!-- Time Ago -->
+        <TextView
+            android:id="@+id/tv_time_ago"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2h ago"
+            android:textSize="12sp"
+            android:textColor="@color/text_secondary"
+            app:layout_constraintTop_toTopOf="@id/tv_author_name"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Thread Title -->
+        <TextView
+            android:id="@+id/tv_thread_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Thread Title"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:maxLines="2"
+            android:ellipsize="end"
+            app:layout_constraintTop_toBottomOf="@id/view_avatar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Thread Content Preview -->
+        <TextView
+            android:id="@+id/tv_thread_content"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Thread content preview goes here..."
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:maxLines="3"
+            android:ellipsize="end"
+            android:lineSpacingExtra="2dp"
+            app:layout_constraintTop_toBottomOf="@id/tv_thread_title"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Divider -->
+        <View
+            android:id="@+id/divider"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:background="@color/divider"
+            app:layout_constraintTop_toBottomOf="@id/tv_thread_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Like Button -->
+        <ImageButton
+            android:id="@+id/btn_like"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/ic_like"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Like"
+            app:layout_constraintTop_toBottomOf="@id/divider"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Likes Count -->
+        <TextView
+            android:id="@+id/tv_likes_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            app:layout_constraintTop_toTopOf="@id/btn_like"
+            app:layout_constraintBottom_toBottomOf="@id/btn_like"
+            app:layout_constraintStart_toEndOf="@id/btn_like"
+            android:layout_marginStart="4dp"/>
+
+        <!-- Reply Button -->
+        <ImageButton
+            android:id="@+id/btn_reply"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/ic_reply"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Reply"
+            app:layout_constraintTop_toTopOf="@id/btn_like"
+            app:layout_constraintStart_toEndOf="@id/tv_likes_count"
+            android:layout_marginStart="24dp"/>
+
+        <!-- Replies Count -->
+        <TextView
+            android:id="@+id/tv_replies_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            app:layout_constraintTop_toTopOf="@id/btn_reply"
+            app:layout_constraintBottom_toBottomOf="@id/btn_reply"
+            app:layout_constraintStart_toEndOf="@id/btn_reply"
+            android:layout_marginStart="4dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
+

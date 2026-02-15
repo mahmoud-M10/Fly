@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom Navigation Menu with 4 tabs: Home, Threads, Bookings, Profile -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Home Tab -->
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home"/>
+
+    <!-- Threads Tab -->
+    <item
+        android:id="@+id/nav_threads"
+        android:icon="@drawable/ic_threads"
+        android:title="Threads"/>
+
+    <!-- Bookings Tab -->
+    <item
+        android:id="@+id/nav_bookings"
+        android:icon="@drawable/ic_airplane"
+        android:title="Bookings"/>
+
+    <!-- Profile Tab -->
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_person"
+        android:title="Profile"/>
+
+</menu>
